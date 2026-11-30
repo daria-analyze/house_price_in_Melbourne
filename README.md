@@ -12,7 +12,7 @@
 * **Scikit-learn** (DecisionTree, RandomForest, метрики, train_test_split)
 * **Визуализация** (Matplotlib, Seaborn)
 * **Среда:** Jupyter Notebook (VS Code), Git, GitHub.
-______________________________________________________
+________________________________________________________________
 
 ##  1. Exploratory Data Analysis (EDA)
 Ключевые инсайты исследовательского анализа:
@@ -23,7 +23,9 @@ ______________________________________________________
 <img width="1194" height="740" alt="image-3" src="https://github.com/user-attachments/assets/023f1f8e-c6ce-40b3-ad6e-e0030185efbc" />
 <img width="1556" height="741" alt="image-2" src="https://github.com/user-attachments/assets/b15b5243-f27a-40b8-9805-7105aefe6f37" />
 <img width="1324" height="673" alt="image-1" src="https://github.com/user-attachments/assets/c3d5cfbe-e143-4048-92d3-e5d4b96c19c3" />
-_____________________________________________________
+
+
+_____________________________________________________________________
 ## 2. Предобработка данных
 * **Дубликаты:** Не обнаружены.
 * **Пропуски:** Обнаружены в колонках `BuildingArea` (47%), `YearBuilt` (39%), `CouncilArea` (10%), `Car` (0.4%). 
