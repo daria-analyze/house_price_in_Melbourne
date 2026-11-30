@@ -1,3 +1,4 @@
+
 # Melbourne Housing Price Prediction (ML Project)
 
 Проект по анализу и прогнозированию цен на недвижимость в Мельбурне с использованием алгоритмов машинного обучения.
@@ -19,9 +20,9 @@ ______________________________________________________
 * Boxplot показал, что медианная цена в престижном `Southern Metropolitan` почти в 3 раза выше, чем в `Western Victoria`.
 * Зависимость цены от расстояния до центра нелинейная. Дорогие дома сконцентрированы в радиусе 0-10 км от центра.
 
-![alt text](image-1.png)
-![alt text](image-2.png)
-![alt text](image-3.png)
+<img width="1194" height="740" alt="image-3" src="https://github.com/user-attachments/assets/023f1f8e-c6ce-40b3-ad6e-e0030185efbc" />
+<img width="1556" height="741" alt="image-2" src="https://github.com/user-attachments/assets/b15b5243-f27a-40b8-9805-7105aefe6f37" />
+<img width="1324" height="673" alt="image-1" src="https://github.com/user-attachments/assets/c3d5cfbe-e143-4048-92d3-e5d4b96c19c3" />
 _____________________________________________________
 ## 2. Предобработка данных
 * **Дубликаты:** Не обнаружены.
